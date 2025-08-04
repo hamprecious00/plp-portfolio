@@ -27,7 +27,7 @@ hamphrey-portfolio/
 ## 🚀 Usage
 1. Clone repo:
    ```bash
-   git clone https://github.com/yourusername/hamphrey-portfolio.git
+   git clone https://github.com/hamprecious00/plp-portfolio.git
    ```
 2. Open `index.html` in a browser.
 
